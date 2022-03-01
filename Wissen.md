@@ -31,5 +31,5 @@
 * <img width="295" alt="Screenshot 2022-03-01 at 20 27 32" src="https://user-images.githubusercontent.com/4959854/156235452-19393969-7c28-48d1-bd98-37ff8ffcd6f0.png">
 * Deine Änderungen kannst du dann machen wenn du wieder auf dieses Symbol klickst:
 * <img width="49" alt="Screenshot 2022-03-01 at 20 28 54" src="https://user-images.githubusercontent.com/4959854/156235532-2bb43157-de4b-47bf-8180-d4249706ebb1.png">
-* Wenn du deine Arbeit getan hast wieder auf das Git Symbol (siehe oben) klicken und die Pfeile anklicken.
+* Wenn du deine Arbeit getan hast wieder auf das Git Symbol (siehe oben) klicken, mit dem Hackerl die Änderungen committen und dann die Pfeile anklicken um die Änderungen an den Server zu schicken.
 * Kurz (ca. 1 Minute) warten und die Änderungen sollten auf deiner Homepage live sein. 
