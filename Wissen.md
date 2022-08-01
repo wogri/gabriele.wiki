@@ -33,3 +33,15 @@
 * <img width="49" alt="Screenshot 2022-03-01 at 20 28 54" src="https://user-images.githubusercontent.com/4959854/156235532-2bb43157-de4b-47bf-8180-d4249706ebb1.png">
 * Wenn du deine Arbeit getan hast wieder auf das Git Symbol (siehe oben) klicken, mit dem Hackerl die Änderungen committen und dann die Pfeile anklicken um die Änderungen an den Server zu schicken.
 * Kurz (ca. 1 Minute) warten und die Änderungen sollten auf deiner Homepage live sein. 
+
+## Abwesenheits-Mailbox
+
+Um die Mailbox zu besprechen ist folgendes zu tun: 
+
+* 1301 rufen. 
+* Kennwort eingeben und `#` drücken
+* 0 drücken
+* 1 drücken
+* Wenn die Sprachnachricht fertig gesprochen wurde, `#` drücken. 
+* 2 drücken um die Nachricht anzuhören, 1 drücken zum Speichern.
+* Auflegen
