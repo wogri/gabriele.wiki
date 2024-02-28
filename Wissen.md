@@ -45,3 +45,7 @@ Um die Mailbox zu besprechen ist folgendes zu tun:
 * Wenn die Sprachnachricht fertig gesprochen wurde, `#` drücken. 
 * 2 drücken um die Nachricht anzuhören, 1 drücken zum Speichern.
 * Auflegen
+
+## Mit versteckter Nummer vom Handy anrufen: 
+
+#31# und dann die Nummer wählen. 
